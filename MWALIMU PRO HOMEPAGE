@@ -1,0 +1,21 @@
+import Link from "next/link";
+
+export default function Home() {
+  return (
+    <main style={{fontFamily:"Arial",padding:25,maxWidth:900,margin:"auto"}}>
+      <h1 style={{color:"#084080"}}>MWALIMU PRO</h1>
+      <h3>TEKNOLOJIA KWA MAENDELEO YA ELIMU</h3>
+      <p>Karibu kwenye jukwaa la kidijitali la kuwasaidia walimu Tanzania.</p>
+      <h2>Huduma zetu</h2>
+      <ul>
+        <li>Maandalio ya masomo</li>
+        <li>Maazimio ya kazi</li>
+        <li>Ratiba kuu za shule</li>
+        <li>Mitihani na tathmini</li>
+        <li>Elimu jumuishi</li>
+        <li>Maktaba ya nyaraka</li>
+      </ul>
+      <p>Jukwaa la walimu kuanzia elimu ya awali hadi darasa la saba.</p>
+    </main>
+  );
+}
