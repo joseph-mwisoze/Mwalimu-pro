@@ -1,45 +1,52 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 
-export default function Ingia() {
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
-
+export default function Home() {
   return (
-    <main style={{maxWidth:420, margin:"40px auto", padding:20, fontFamily:"Arial"}}>
-      <h1 style={{color:"#083b78"}}>MWALIMU PRO</h1>
-      <h2>Ingia kwenye akaunti</h2>
-      <p>Karibu kwenye jukwaa la walimu.</p>
+    <main style={{
+      fontFamily: "Arial",
+      padding: 25,
+      maxWidth: 900,
+      margin: "auto",
+      color: "#17324d"
+    }}>
+      <h1 style={{color: "#0b65b8", fontSize: 32}}>
+        MWALIMU PRO
+      </h1>
 
-      <form onSubmit={(e) => e.preventDefault()}>
-        <label>Barua pepe</label>
-        <input
-          type="email"
-          placeholder="Barua pepe"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-          style={{display:"block", width:"100%", padding:12, margin:"10px 0"}}
-        />
+      <h3>TEKNOLOJIA KWA MAENDELEO YA ELIMU</h3>
 
-        <label>Nenosiri</label>
-        <input
-          type="password"
-          placeholder="Nenosiri"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-          style={{display:"block", width:"100%", padding:12, margin:"10px 0"}}
-        />
+      <p>
+        Karibu kwenye jukwaa la kidijitali linalowawezesha
+        walimu kuboresha ufundishaji na ujifunzaji.
+      </p>
 
-        <button type="submit" style={{background:"#0b65b8", color:"white", padding:12, border:0, borderRadius:8, width:"100%"}}>
-          Ingia
+      <h2>HUDUMA ZETU</h2>
+
+      <ul>
+        <li>Maandalio ya masomo</li>
+        <li>Maazimio ya kazi</li>
+        <li>Ratiba za shule</li>
+        <li>Mitihani na tathmini</li>
+        <li>Elimu jumuishi</li>
+        <li>Maktaba ya nyaraka</li>
+      </ul>
+
+      <p>
+        Jukwaa kwa walimu kuanzia elimu ya awali hadi
+        darasa la saba.
+      </p>
+
+      <Link href="/ingia">
+        <button style={{
+          background: "#0b65b8",
+          color: "white",
+          padding: 14,
+          border: 0,
+          borderRadius: 8
+        }}>
+          INGIA KWENYE AKAUNTI
         </button>
-      </form>
-
-      <p><Link href="/">Rudi mwanzo</Link></p>
+      </Link>
     </main>
   );
 }
