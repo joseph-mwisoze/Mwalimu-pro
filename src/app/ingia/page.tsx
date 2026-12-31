@@ -14,7 +14,7 @@ export default function Ingia() {
       <p>Karibu kwenye jukwaa la walimu.</p>
 
       <form onSubmit={(e) => e.preventDefault()}>
-        <label barua pepe</label>
+        <label>Barua pepe</label>
         <input
           type="email"
           placeholder="Barua pepe"
